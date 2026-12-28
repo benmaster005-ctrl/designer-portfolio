@@ -10,6 +10,7 @@ export const categories = [
 ]
 // Doubles pages intérieures montrées dans les réalisations : on y voit le contenu, pas la couverture
 export const doubles = {'kaliso-brochure':[4,5], 'ondeva-brochure':[6,5], 'sevara-brochure':[2,3], 'tanaboa-catalogue':[4,5], 'batoka-catalogue':[2,3]}
+export const legendes = {kaliso:'Logiciel de gestion', ondeva:'Internet et téléphonie d’entreprise', tanaboa:'Produits alimentaires', habilea:'Promotion immobilière', batoka:'Matériel pour commerces et bureaux', sevara:'Formation professionnelle'}
 export const projets = [
  {id:'kaliso', marque:'Kaliso', titre:'Présenter un logiciel de gestion à des commerçants', secteur:'Technologie et logiciels', type:'Flyer, fiche des fonctionnalités, brochure, visuels numériques', fond:'#FF5B22', encre:'#1B1024',
   accroche:'Un logiciel ne se photographie pas. Ses écrans deviennent l’image, et le quotidien du commerçant devient le texte.',

@@ -1,7 +1,7 @@
 """Télécharge les polices Google (licence OFL) en local et écrit src/fonts/fonts.css."""
 import re, urllib.request, pathlib
 D = pathlib.Path(__file__).parent.parent / 'src/fonts'
-F = ['Sofia+Sans+Extra+Condensed:wght@400..900','Sofia+Sans:wght@400..800','Red+Hat+Display:wght@400..900',
+F = ['Poppins:wght@400;500;600;700','Red+Hat+Display:wght@400..900',
  'Sora:wght@300..800','Caprasimo','Figtree:wght@400..800','Jost:wght@300..700',
  'Barlow+Condensed:wght@500;600;700','Barlow:wght@400;500;600;700','Lexend:wght@300..800']
 UA = {'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'}
