@@ -24,7 +24,7 @@
 
 **Approche créative.** Beaucoup de blanc, peu de texte par page. L’arche du logo sert de fenêtre aux photographies. Le plan de la villa est coté et ses surfaces s’additionnent. Un vert profond et une brume claire, proches du jardin et de l’enduit. L’ocre désigne le bien présenté et l’action à faire. Jost, fine et géométrique, proche du dessin d’architecte. Les chiffres importants sont grands et légers.
 
-**Livrables.** Flyer Les Alizés (A4) ; Fiche Villa Harmattan (A4, 2 pages) ; Présentation aux acquéreurs (16:9, 7 pages) ; Statut WhatsApp (1080 × 1920).
+**Livrables.** Flyer Les Alizés (A4 paysage) ; Fiche Villa Harmattan (A4, 2 pages) ; Présentation aux acquéreurs (16:9, 7 pages) ; Statut WhatsApp (1080 × 1920).
 
 **Images.** Plan de villa et plan de masse dessinés pour le projet. Photographies d’illustration : Pexels.
 

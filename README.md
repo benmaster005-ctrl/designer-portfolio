@@ -42,7 +42,7 @@ node outils/textures.mjs                       # écrans et étiquettes
 python src/blender/tanaboa.py                  # rendus 3D d'un projet (Q=0.3 pour un essai rapide)
 node outils/supports.mjs tanaboa --impression  # PDF et aperçus d'une marque
 python3 outils/rogne.py                          # zones de rogne des PDF imprimeur
-python src/blender/supports.py                 # mises en scène des brochures
+node outils/vues.mjs                           # vues à plat des supports pour le site
 node outils/portfolio.mjs                      # portfolio.pdf
 node outils/site.mjs                           # docs/
 node outils/textes.mjs                         # textes Behance

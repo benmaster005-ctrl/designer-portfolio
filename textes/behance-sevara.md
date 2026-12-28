@@ -23,7 +23,7 @@
 
 **Objectif.** Montrer ce que l’on saura faire à la fin, le temps nécessaire et la marche à suivre pour s’inscrire.
 
-**Approche créative.** Les trois marches du logo découpent les photographies et deviennent des graphiques : durée des formations, étapes d’inscription, dates de rentrée. Un jaune visible de loin sur un mur ou dans la rue, un bordeaux qui donne du sérieux et garde un bon contraste. Lexend, dessinée pour faciliter la lecture. Titres serrés et gras, textes aérés.
+**Approche créative.** Les marches du logo découpent les photographies et deviennent des graphiques : modules du flyer, durée des formations, étapes d’inscription, dates de rentrée. Un jaune visible de loin sur un mur ou dans la rue, un bordeaux qui donne du sérieux et garde un bon contraste. Lexend, dessinée pour faciliter la lecture. Titres serrés et gras, textes aérés.
 
 **Livrables.** Flyer Installateur solaire (A4) ; Programme détaillé (A4, 2 pages) ; Brochure des formations (A4, 6 pages) ; Publication, rentrée (1080 × 1080) ; Statut WhatsApp (1080 × 1920).
 
