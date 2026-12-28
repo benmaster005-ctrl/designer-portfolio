@@ -11,7 +11,7 @@
   // Agrandissement
   const dia = document.querySelector('dialog')
   if (dia) {
-    q('[data-zoom]').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'), g = dia.querySelector('img'); g.src = i.currentSrc || i.src; g.alt = i.alt; g.className = i.width > i.height ? 'pay' : ''; dia.showModal(); dia.scrollTo(0, 0) }))
+    q('[data-zoom]').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'), g = dia.querySelector('img'); g.src = i.src; g.alt = i.alt; g.className = i.width > i.height ? 'pay' : ''; dia.showModal(); dia.scrollTo(0, 0) }))
     dia.addEventListener('click', () => dia.close())
   }
   // Accueil : le prix du message est entouré, une flèche le mène à son étiquette sur le flyer
