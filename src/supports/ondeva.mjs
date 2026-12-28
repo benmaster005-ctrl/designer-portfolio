@@ -1,4 +1,5 @@
 import {logo, signe, photo, rendu, FICTIF, fcfa} from '../commun.mjs'
+import {ondeva as flyer} from './flyers.mjs'
 const css = `body{font-family:Sora;font-weight:400;color:#062B2D;font-size:3.35mm;line-height:1.55}h1,h2,h3{font-weight:600;letter-spacing:-.045em;line-height:1.02}h3{letter-spacing:-.03em;line-height:1.15}b{font-weight:600}
 .pe{background:#00393B;color:#fff}.me{background:#CFF3E8}.co{background:#FF5470}
 .pg{position:absolute;bottom:10mm;font-size:2.9mm;left:16mm;right:16mm;display:flex;justify-content:space-between}
@@ -44,4 +45,4 @@ const brochure = [
 <div class="a" style="left:16mm;top:112mm;font-size:4.6mm;line-height:1.75;font-weight:600">Entreprises : 6 00 00 00 00<br>entreprises@ondeva.example<br>Bonanjo, Douala</div><p class="a fic" style="left:16mm;bottom:12mm;width:46mm">${FICTIF} Coordonnées, offres et tarifs fictifs.</p>`],
 ]
 const statut = ['pe', `<img class="a cv" src="${photo('o-antenne')}" style="left:0;top:760px;width:1080px;height:1160px;object-position:50% 22%"><div class="a" style="inset:0;background:linear-gradient(#00393B 40%,#00393B00 62%)"></div><div class="a libre" style="left:40px;top:830px">${onde('1000px','#FF5470',8,1.8)}</div><div class="a" style="left:80px;top:110px">${logo('ondeva','66px')}</div><h1 class="a" style="left:76px;top:270px;font-size:118px;width:940px">Votre dépôt aussi peut être en ligne</h1><p class="a co" style="left:80px;bottom:190px;color:#062B2D;font-weight:600;font-size:42px;line-height:1.35;padding:32px 40px">Accès radio pour les sites<br>sans fibre. Demandez une visite.</p><p class="a" style="left:80px;bottom:80px;font-size:26px;font-weight:600;color:#fff;background:#00393B;padding:10px 16px">Marque fictive, projet de démonstration</p>`]
-export default {css, docs: [{id:'brochure', titre:'Ondeva – Brochure entreprises', w:210, h:297, pages:brochure}, {id:'statut', titre:'Ondeva – Statut WhatsApp', w:1080, h:1920, u:'px', pages:[statut]}]}
+export default {css, docs: [{id:'flyer', titre:'Ondeva – Flyer entreprises', w:210, h:297, pages:[flyer]}, {id:'brochure', titre:'Ondeva – Brochure entreprises', w:210, h:297, pages:brochure}, {id:'statut', titre:'Ondeva – Statut WhatsApp', w:1080, h:1920, u:'px', pages:[statut]}]}
